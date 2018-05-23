@@ -10,6 +10,7 @@
 # https://opensource.org/licenses/MIT
 #
 
+import utils.session
 from google.appengine.api import memcache, images
 import json
 import os
